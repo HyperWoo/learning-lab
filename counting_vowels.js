@@ -1,13 +1,10 @@
 function count_vowels(word) {
+
+const vowels = "aeiou"
+const words = word.toLowerCase();
   let count = 0;
-  for (const char of word) {
-    if (
-      char === "a" ||
-      char === "e" ||
-      char === "i" ||
-      char === "o" ||
-      char === "u"
-    ) {
+  for (const char of words) {
+    if (vowels.includes(char)) {
       count++;
     }
   }
